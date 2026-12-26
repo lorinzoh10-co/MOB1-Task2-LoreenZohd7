@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aff_primary">#FF8C4F36</color>
+    <color name="aff_background">#FFFFF8F5</color>
+    <color name="aff_on_background">#FF221A16</color>
+    <color name="aff_card">#FFF5DED4</color>
+    <color name="aff_on_card">#FF52443C</color>
+</resources>

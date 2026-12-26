@@ -1,0 +1,11 @@
+<resources>
+    <style name="Base.Theme.Affirmations" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/aff_primary</item>
+        <item name="android:colorBackground">@color/aff_background</item>
+        <item name="colorOnBackground">@color/aff_on_background</item>
+        <item name="colorSurface">@color/aff_background</item>
+        <item name="colorOnSurface">@color/aff_on_background</item>
+    </style>
+
+    <style name="Theme.Affirmations" parent="Base.Theme.Affirmations" />
+</resources>
