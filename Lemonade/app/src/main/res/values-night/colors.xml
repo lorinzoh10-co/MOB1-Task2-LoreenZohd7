@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="lemon_primary">#FFDCC830</color>
+    <color name="lemon_background">#FF1D1C16</color>
+    <color name="lemon_on_background">#FFE7E2D9</color>
+    <color name="lemon_app_bar">#FF504700</color>
+    <color name="lemon_on_app_bar">#FFF9E44C</color>
+    <color name="lemon_tile">#FF294E3B</color>
+</resources>

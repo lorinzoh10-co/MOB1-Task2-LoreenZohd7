@@ -1,0 +1,15 @@
+<resources>
+    <style name="Base.Theme.Lemonade" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/lemon_primary</item>
+        <item name="android:colorBackground">@color/lemon_background</item>
+        <item name="colorOnBackground">@color/lemon_on_background</item>
+        <item name="colorSurface">@color/lemon_background</item>
+        <item name="colorOnSurface">@color/lemon_on_background</item>
+    </style>
+
+    <style name="Theme.Lemonade" parent="Base.Theme.Lemonade" />
+
+    <style name="TextAppearance.Lemonade.Title" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

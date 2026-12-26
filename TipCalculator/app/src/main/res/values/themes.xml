@@ -1,0 +1,19 @@
+<resources>
+    <style name="Base.Theme.TipCalculator" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/tip_primary</item>
+        <item name="colorOnPrimary">@color/tip_on_primary</item>
+        <item name="colorPrimaryContainer">@color/tip_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/tip_on_primary_container</item>
+        <item name="android:colorBackground">@color/tip_background</item>
+        <item name="colorOnBackground">@color/tip_on_background</item>
+        <item name="colorSurface">@color/tip_background</item>
+        <item name="colorOnSurface">@color/tip_on_background</item>
+        <item name="colorSurfaceVariant">@color/tip_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/tip_on_surface_variant</item>
+        <!-- Used by the filled text fields and the switch track -->
+        <item name="colorSurfaceContainerHighest">@color/tip_surface_variant</item>
+        <item name="colorOutline">@color/tip_outline</item>
+    </style>
+
+    <style name="Theme.TipCalculator" parent="Base.Theme.TipCalculator" />
+</resources>

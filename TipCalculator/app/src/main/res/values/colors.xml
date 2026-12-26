@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="tip_primary">#FF984061</color>
+    <color name="tip_on_primary">#FFFFFFFF</color>
+    <color name="tip_primary_container">#FFFFD9E2</color>
+    <color name="tip_on_primary_container">#FF3E001D</color>
+    <color name="tip_background">#FFFAFCFF</color>
+    <color name="tip_on_background">#FF001F2A</color>
+    <color name="tip_surface_variant">#FFF2DDE2</color>
+    <color name="tip_on_surface_variant">#FF514347</color>
+    <color name="tip_outline">#FF837377</color>
+</resources>
